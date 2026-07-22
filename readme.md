@@ -18,11 +18,3 @@
 
 我已经学会使用 GitHub Desktop 克隆仓库。
 
-
-
-\## 分支学习记录
-
-
-
-我正在 add-learning-note 分支上修改 README。
-
