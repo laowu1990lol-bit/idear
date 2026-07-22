@@ -26,3 +26,11 @@
 
 我正在 add-learning-note 分支上修改 README。
 
+
+
+\## 仓库用途
+
+
+
+这个仓库用于学习 GitHub 的基本操作。
+
